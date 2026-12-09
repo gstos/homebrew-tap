@@ -24,16 +24,20 @@ Installs onto your `PATH`:
 ## Install macOS Menu Bar App (`Deskie.app`)
 
 ```sh
-brew install --cask --no-quarantine gstos/tap/deskie
+brew install --cask gstos/tap/deskie
 ```
 
 Installs **`Deskie.app`** into `/Applications/Deskie.app` (Apple Silicon, macOS 14+ Sonoma or newer).
 
-> **Gatekeeper note:** `Deskie.app` is currently ad-hoc signed rather than Apple-notarized, so pass `--no-quarantine` on first install.
+> **Gatekeeper note:** `Deskie.app` is currently ad-hoc signed and not yet notarized. If macOS blocks first launch, allow it in System Settings → Privacy & Security ("Open Anyway"), or run:
+> ```sh
+> xattr -dr com.apple.quarantine /Applications/Deskie.app
+> ```
+> *(Current Homebrew no longer accepts `--no-quarantine`.)*
 
 ## Installing Both CLI and GUI
 
-You can install both the Formula (`brew install deskie`) and Cask (`brew install --cask --no-quarantine deskie`) on the same Mac:
+You can install both the Formula (`brew install deskie`) and Cask (`brew install --cask deskie`) on the same Mac:
 - The Formula puts CLI binaries on `PATH` (e.g. `/opt/homebrew/bin/deskie`).
 - The Cask puts a self-contained copy inside `/Applications/Deskie.app/Contents/MacOS/`, so Homebrew has zero `PATH` conflicts.
 - Both talk to the same local client daemon socket, `peers.json`, and config directory (`~/Library/Application Support/deskie/`).
