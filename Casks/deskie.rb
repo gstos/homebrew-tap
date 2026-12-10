@@ -15,7 +15,7 @@ cask "deskie" do
   desc "Cross-platform, split-binary remote desktop menubar companion"
   homepage "https://github.com/gstos/deskie"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Deskie.app"
