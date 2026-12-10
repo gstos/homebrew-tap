@@ -6,10 +6,10 @@ require_relative "../lib/deskie_github_private_release_download_strategy"
 cask "deskie" do
   arch arm: "arm64"
 
-  version "0.1.0-rc1"
-  sha256 "20a830dea33e2670c81deea215bc849d862608d980cb3236a1367daf67cbf2a2"
+  version "0.1.0-rc2"
+  sha256 "1ae4632d8b81bfcceef20747d0c4ff486822a9c818b045258ac9c9be105e6ba3"
 
-  url "https://github.com/gstos/deskie/releases/download/v0.1.0-rc1/Deskie-0.1.0-rc1-darwin-arm64.app.zip",
+  url "https://github.com/gstos/deskie/releases/download/v0.1.0-rc2/Deskie-0.1.0-rc2-darwin-arm64.app.zip",
       using: DeskieGitHubPrivateReleaseDownloadStrategy
   name "Deskie"
   desc "Cross-platform, split-binary remote desktop menubar companion"
