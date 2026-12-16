@@ -6,33 +6,33 @@ require_relative "../lib/beadlock_github_private_release_download_strategy"
 class Beadlock < Formula
   desc "Bead-bound CoW worktrees and enforced R/A/W file locks for multi-agent repos"
   homepage "https://github.com/gstos/beadlock"
-  version "0.1.0-rc.1"
+  version "0.1.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.1.0-rc.1/beadlock-0.1.0-rc.1-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.1.0/beadlock-0.1.0-darwin-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "6347b4226905c726d468d59ebcb2f9bc283c21f18b75c21ab1d67ffd55f00613"
+      sha256 "b23cdd9fd8a2cff1207acce060123eeab00aa3a19ceaffb435f5698653e0a111"
     end
 
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.1.0-rc.1/beadlock-0.1.0-rc.1-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.1.0/beadlock-0.1.0-darwin-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "058539095f744fb30e91c10180bf22a26ccd12de07e90410432041b7f4c1d73e"
+      sha256 "779b938a71b58d70ce54212d560f33c5337e7fedc9d68949b2619169f210fd32"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.1.0-rc.1/beadlock-0.1.0-rc.1-linux-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.1.0/beadlock-0.1.0-linux-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "1f098eae3349d319fe82b3e058b603dc23561e9f54af4de78f9230dd5fc82cd0"
+      sha256 "af770b0b088c4abfe69ac91fc55c460cc90b1a536d10f36697b1f867745b93f0"
     end
 
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.1.0-rc.1/beadlock-0.1.0-rc.1-linux-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.1.0/beadlock-0.1.0-linux-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "f625254f3ebbf176dfd94a8b9e1e337bd966ca068749c67fc903cb67187a69e6"
+      sha256 "112b2ddfc46d41c9da028fa01827a90d5233037bffbf614d82e8588260e7fbfc"
     end
   end
 
