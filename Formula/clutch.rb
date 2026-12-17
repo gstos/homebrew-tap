@@ -6,34 +6,34 @@ require_relative "../lib/clutch_github_private_release_download_strategy"
 class Clutch < Formula
   desc "A2A v1.0 Agent Dispatcher & Composable Template Engine"
   homepage "https://github.com/gstos/clutch"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.0/clutch-0.2.0-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-darwin-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "12b4931ebeb9bee9052eb05995eccaa72541628a180cfd9eae7b3999c9d317f9"
+      sha256 "5878d666501810293ef8398dfde54b6c2eeda02a539f264e9a8faea36962c34d"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.0/clutch-0.2.0-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-darwin-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "4766a4dc93d5e045202800bef6a9058626792590b97ab0fe7c52ab82abcc4762"
+      sha256 "152b93d637be6898bee4958f40427bfa164ac2aeb68c1a6754b3471776cdd789"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.0/clutch-0.2.0-linux-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-linux-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "a357a826d4e1704b15309469b8fa72eefa21d95eaf22bcf3f53e87f252dca2f7"
+      sha256 "ebc36a7aa6f59dc90f299bb8abcfb0813c03dcf8cdc751a703e2d29fcdcfb5d1"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.0/clutch-0.2.0-linux-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-linux-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "34cd53beabc787fa2227a6de0f64da2d86b35b9a98f000aabb352bf99866f1a1"
+      sha256 "463146f4651b8dc3c9d3fadb6cf320222b647dbbf8c46d0f4f949e04e8020584"
     end
   end
 
