@@ -4,35 +4,35 @@
 require_relative "../lib/axle_github_private_release_download_strategy"
 
 class Axle < Formula
-  desc "Agent communication & A2A v1.0 routing plane (ACP bridge, single-port registrar, outbound client)"
+  desc "Pure P2P A2A v1.0 device (ACP bridge, interactive session mailbox, direct pairing, outbound client & MCP)"
   homepage "https://github.com/gstos/axle"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/axle/releases/download/v0.1.0/axle-0.1.0-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.2.0/axle-0.2.0-darwin-arm64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "047cdc4d7c5c7f1292813efcf7a0c721fa28c5c94df7ad076a9e6ccbd81b8eeb"
+      sha256 "545523c315f9a2514d4b599148eb7e7f2abfd589d7bff30fe27c5e462aa293e6"
     end
 
     on_intel do
-      url "https://github.com/gstos/axle/releases/download/v0.1.0/axle-0.1.0-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.2.0/axle-0.2.0-darwin-amd64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "1a450447878ad68f45cd7251c331e3469f2e8f5aff82677af516d15bcfb8869c"
+      sha256 "df9638b3082f2c57d03cd7d0c77af18d5e8438a7aef39fbc950cdecf7f6f6311"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/axle/releases/download/v0.1.0/axle-0.1.0-linux-amd64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.2.0/axle-0.2.0-linux-amd64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "0b98d98160035b534a6e36b7d8ec01ac7ecdb785d595f65b97c4514b96c9102f"
+      sha256 "3b0db387296cd8a86d6732ae5fa94891baf88b374c04640e0df2b6328334523c"
     end
 
     on_arm do
-      url "https://github.com/gstos/axle/releases/download/v0.1.0/axle-0.1.0-linux-arm64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.2.0/axle-0.2.0-linux-arm64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "f489c812288c5f1e1b7d955937bf5c6072fe6331bfa6d958fed24017280c0809"
+      sha256 "a4de114e89544cc3c4e62843abd1396c62a91ece52da90a3f7a42c6b7f304b55"
     end
   end
 
@@ -43,9 +43,9 @@ class Axle < Formula
 
   def caveats
     <<~EOS
-      To initialize axle in a repository and start the single-port Registrar (127.0.0.1:17420):
-        axle init
-        axle registrar service install   # or: axle registrar start
+      To initialize axle in a repository (pure P2P or paired with a wheel hub):
+        axle init --mcp all
+        axle pair <invite|wheel-url>     # pair directly with a peer or wheel hub
         axle doctor --fix
     EOS
   end
