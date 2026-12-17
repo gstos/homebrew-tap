@@ -6,34 +6,34 @@ require_relative "../lib/beads_github_private_release_download_strategy"
 class Beads < Formula
   desc "Slim, Dolt-free, Git-native issue tracker and dependency DAG"
   homepage "https://github.com/gstos/beads"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beads/releases/download/v0.1.0/beads-0.1.0-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-darwin-arm64.tar.gz",
           using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "709944cbef5fe237d6a8ff742e4bcb0b4017dbb169b7338adf8d11ccf03f3b6f"
+      sha256 "c72fd7cb3c67c30deef266ca629547b91f93198292497cf667fc41c275409f83"
     end
 
     on_intel do
-      url "https://github.com/gstos/beads/releases/download/v0.1.0/beads-0.1.0-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-darwin-amd64.tar.gz",
           using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "73b4d40b85131ff829ea1d1a5c68e399ec06b4514b517ccc0b2bc3c768d9e33c"
+      sha256 "9c3c816972b7643b63f408de1b45794e9553538990ecfda6caf81add5e501448"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/beads/releases/download/v0.1.0/beads-0.1.0-linux-arm64.tar.gz",
+      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-linux-arm64.tar.gz",
           using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "882fd3eaa90e97f4a8fcd2bb13f02192c9547c7da027ba0b64da1c1ae1ac9ccc"
+      sha256 "a297f61e93d0b1869a328b7db3f2914ca13d3e869dbd27dd6f8b2724c51c45a8"
     end
 
     on_intel do
-      url "https://github.com/gstos/beads/releases/download/v0.1.0/beads-0.1.0-linux-amd64.tar.gz",
+      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-linux-amd64.tar.gz",
           using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "ea7b7366f0666f2356014167ae7c1b81bd4616e4d3889fac27b65676c391c14b"
+      sha256 "e7e284ab98d4ea3631f3ded8d48cac86c41135ccb1348c7746ec8ca286b2afbe"
     end
   end
 
