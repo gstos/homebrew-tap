@@ -4,68 +4,58 @@
 require_relative "../lib/beadlock_github_private_release_download_strategy"
 
 class Beadlock < Formula
-  desc "Bead-bound CoW worktrees and enforced R/A/W file locks for multi-agent repos"
+  desc "Unified Git-native issue tracker, CoW worktrees, and R/A/W file locks (bl)"
   homepage "https://github.com/gstos/beadlock"
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.2.1/beadlock-0.2.1-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/bl-0.3.0-darwin-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "5526b2113fa1eef6b451dff3f8d20567738490a4c6d35923a100ec7a72907997"
+      sha256 "2b26406faafdc3993aaeb8339a96902ab190ce225ce68f60be0a6373418d1968"
     end
 
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.2.1/beadlock-0.2.1-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/bl-0.3.0-darwin-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "1b4e2b20a597d0131bab42a85145a479d120cf35fbdcd77619edff443be16fb7"
+      sha256 "ff3a1b71cb8349e9ca4c084832aeea2839fc63b1ff219b3b4b0f69ecce806a6c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.2.1/beadlock-0.2.1-linux-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/bl-0.3.0-linux-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "c44046ee81868d5451106c1f1a5dd0c047ec3f8ec4b448371a97718209bbccad"
+      sha256 "a2c88de1517c17b9cf1a53a307cba6f87868045bac61945ce1b51f45f1c7d99d"
     end
 
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.2.1/beadlock-0.2.1-linux-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/bl-0.3.0-linux-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "42a4e93ddc9e162a6e2e29590c8f73e23731fd17ace9bff26b5785aae4bc7f69"
+      sha256 "7e78b1034a130eeb68156bf51cc4be9c6adede4b5c63eabfce2709aee2a57efc"
     end
   end
 
   def install
-    bin.install "beadlock"
-    generate_completions_from_executable(bin/"beadlock", "completion")
-  end
-
-  service do
-    run [opt_bin/"beadlock", "daemon", "run"]
-    keep_alive true
-    working_dir HOMEBREW_PREFIX
-    log_path var/"log/beadlock-daemon.log"
-    error_log_path var/"log/beadlock-daemon.log"
+    bin.install "bl"
+    generate_completions_from_executable(bin/"bl", "completion")
   end
 
   def caveats
     <<~EOS
+      Run once per host to initialize ~/.config/beadlock/config.toml and native harness plugins:
+        bl setup
+
+      Inside a Git repository, initialize bl in one shot (no doctor --fix required):
+        bl init
+
       To enable automatic `cd` into newly created or resumed worktrees, add to your shell rc:
-        eval "$(beadlock shell-init zsh)"   # or bash / fish
-
-      Inside a Git + Beads repository, run:
-        beadlock init --hooks all
-        beadlock doctor --fix
-
-      To run the single multi-repo background GC daemon via Homebrew:
-        brew services start beadlock
-        beadlock daemon add /path/to/repo
+        eval "$(bl shell-init zsh)"   # or bash / fish
     EOS
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/beadlock --version")
-    assert_match "BEADLOCK_CD_FILE", shell_output("#{bin}/beadlock shell-init zsh")
+    assert_match version.to_s, shell_output("#{bin}/bl --version")
+    assert_match "BEADLOCK_CD_FILE", shell_output("#{bin}/bl shell-init zsh")
   end
 end

@@ -6,7 +6,7 @@ require "json"
 require "net/http"
 require "uri"
 
-# Downloads Beadlock GitHub release assets from either public or private
+# Downloads Beadlock/Beads GitHub release assets from either public or private
 # repositories. When HOMEBREW_GITHUB_API_TOKEN is set, it resolves the release
 # asset via the GitHub Releases API and streams the asset without passing the
 # token in URLs, CLI arguments, or logs. When unset or empty, it delegates to
