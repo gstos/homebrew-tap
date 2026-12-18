@@ -6,33 +6,33 @@ require_relative "../lib/axle_github_private_release_download_strategy"
 class Axle < Formula
   desc "Pure P2P A2A v1.0 device (ACP bridge, interactive session mailbox, direct pairing, outbound client & MCP)"
   homepage "https://github.com/gstos/axle"
-  version "0.2.4"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/axle/releases/download/v0.2.4/axle-0.2.4-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.3.0/axle-0.3.0-darwin-arm64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "f45975c57d154a86054873f122d078562fc9c34c06a7d76326021d011feea91c"
+      sha256 "8a78720c471e5c45b2edcc883b21448314d9434fcc56208124fcd2ab830d0443"
     end
 
     on_intel do
-      url "https://github.com/gstos/axle/releases/download/v0.2.4/axle-0.2.4-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.3.0/axle-0.3.0-darwin-amd64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "9445cc6ec8de575472f7dd4fe310cca4a1334ed9819e84f416301ae87dfbe939"
+      sha256 "29af023a1631e7f2024d4ae30a45c32d9c045a6758b4c8dafb17ee8f9fbb9136"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/axle/releases/download/v0.2.4/axle-0.2.4-linux-amd64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.3.0/axle-0.3.0-linux-amd64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "9f62f3af18b1b5e30e8e028edd3395c518618a56839a44db64f81b60427eb471"
+      sha256 "edea20b08ddc07fc7f89c39507138d00265eea14fa700daa16af9b7faf448542"
     end
 
     on_arm do
-      url "https://github.com/gstos/axle/releases/download/v0.2.4/axle-0.2.4-linux-arm64.tar.gz",
+      url "https://github.com/gstos/axle/releases/download/v0.3.0/axle-0.3.0-linux-arm64.tar.gz",
           using: AxleGitHubPrivateReleaseDownloadStrategy
-      sha256 "f81863fc1202404756768d23e37aa0e1f73d95218e9663e350964168ee69270e"
+      sha256 "6d1e36116ed86532d2c2a43b448e849e5ec2a5365e8147acaf1df6926f10c3ea"
     end
   end
 
