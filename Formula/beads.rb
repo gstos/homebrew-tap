@@ -1,39 +1,38 @@
 # typed: false
 # frozen_string_literal: true
 
-require_relative "../lib/beads_github_private_release_download_strategy"
+require_relative "../lib/beadlock_github_private_release_download_strategy"
 
 class Beads < Formula
-  desc "Slim, Dolt-free, Git-native issue tracker and dependency DAG"
-  homepage "https://github.com/gstos/beads"
-  version "0.2.0"
-  license "MIT"
+  desc "Slim Git-native issue tracker and dependency DAG (bd)"
+  homepage "https://github.com/gstos/beadlock"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-darwin-arm64.tar.gz",
-          using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "c72fd7cb3c67c30deef266ca629547b91f93198292497cf667fc41c275409f83"
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/beads-0.3.0-darwin-arm64.tar.gz",
+          using: BeadlockGitHubPrivateReleaseDownloadStrategy
+      sha256 "483855f7bbe8e48a13cc017fda2ee64caec02c8f991a321852b88d1ea15ce5c9"
     end
 
     on_intel do
-      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-darwin-amd64.tar.gz",
-          using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "9c3c816972b7643b63f408de1b45794e9553538990ecfda6caf81add5e501448"
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/beads-0.3.0-darwin-amd64.tar.gz",
+          using: BeadlockGitHubPrivateReleaseDownloadStrategy
+      sha256 "515e57ad61bd2207939529804bc39b69e450572c352b817f14ff190e3780064e"
     end
   end
 
   on_linux do
-    on_arm do
-      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-linux-arm64.tar.gz",
-          using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "a297f61e93d0b1869a328b7db3f2914ca13d3e869dbd27dd6f8b2724c51c45a8"
+    on_intel do
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/beads-0.3.0-linux-amd64.tar.gz",
+          using: BeadlockGitHubPrivateReleaseDownloadStrategy
+      sha256 "5946651a8f8765737f7fa71092c4374613d6046cecffa6b8d63fdafad2c518cb"
     end
 
-    on_intel do
-      url "https://github.com/gstos/beads/releases/download/v0.2.0/beads-0.2.0-linux-amd64.tar.gz",
-          using: BeadsGitHubPrivateReleaseDownloadStrategy
-      sha256 "e7e284ab98d4ea3631f3ded8d48cac86c41135ccb1348c7746ec8ca286b2afbe"
+    on_arm do
+      url "https://github.com/gstos/beadlock/releases/download/v0.3.0/beads-0.3.0-linux-arm64.tar.gz",
+          using: BeadlockGitHubPrivateReleaseDownloadStrategy
+      sha256 "a004eb4bf0e0f4769f45ceac4406cc94da67ca126cd2a5f6b3fcfbba4b4d29a6"
     end
   end
 
@@ -44,12 +43,11 @@ class Beads < Formula
 
   def caveats
     <<~EOS
-      Initialize beads in any Git repository (zero working-tree files, zero Dolt):
-        bd init
-        bd doctor --fix
+      Run once per host to initialize ~/.config/beads/config.toml:
+        bd setup
 
-      Transitioning from an existing Dolt .beads/ project:
-        bd import --from-dolt --export-memories /tmp/memories.jsonl
+      Inside a Git repository:
+        bd init
     EOS
   end
 
