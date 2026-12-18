@@ -4,36 +4,36 @@
 require_relative "../lib/clutch_github_private_release_download_strategy"
 
 class Clutch < Formula
-  desc "A2A v1.0 Agent Dispatcher & Composable Template Engine"
+  desc "Daemonless Universal Agent Launcher, Composable Template Engine & Wheel Resource Layer"
   homepage "https://github.com/gstos/clutch"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.3.0/clutch-0.3.0-darwin-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "5878d666501810293ef8398dfde54b6c2eeda02a539f264e9a8faea36962c34d"
+      sha256 "1f2d8e43858837bd970712b2dddc60ff40f7b97b23b31512ed08bb4a3e8afa81"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.3.0/clutch-0.3.0-darwin-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "152b93d637be6898bee4958f40427bfa164ac2aeb68c1a6754b3471776cdd789"
+      sha256 "ad0ec1026e71b467528baf109027d25f1cc81415f25bf513f9861ced61518a4f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-linux-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.3.0/clutch-0.3.0-linux-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "ebc36a7aa6f59dc90f299bb8abcfb0813c03dcf8cdc751a703e2d29fcdcfb5d1"
+      sha256 "0f85afc87d85b6643a31a53f75c488ac0b62faea3183f4d68b3d328254364aa6"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.2.1/clutch-0.2.1-linux-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.3.0/clutch-0.3.0-linux-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "463146f4651b8dc3c9d3fadb6cf320222b647dbbf8c46d0f4f949e04e8020584"
+      sha256 "5339150c3aede7c5e358be62710e87afcf38231c079d7ee9a9bd647efa33138e"
     end
   end
 
@@ -44,12 +44,13 @@ class Clutch < Formula
 
   def caveats
     <<~EOS
+      Bootstrap host templates and default harness config:
+        clutch setup
+        eval "$(clutch shell-init zsh)"   # or bash / fish
+
       Inside a project repository, scaffold starter templates and verify dependencies:
         clutch init --preset standard
-        clutch doctor --fix
-
-      Wire clutch MCP tools into interactive coding harnesses:
-        clutch mcp install --harnesses all
+        clutch doctor
     EOS
   end
 
