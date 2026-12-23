@@ -6,34 +6,34 @@ require_relative "../lib/cage_github_private_release_download_strategy"
 class Cage < Formula
   desc "Isolated tool & runner jail backed by wheel leases and approvals"
   homepage "https://github.com/gstos/cage"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.1.0/cage_0.1.0_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_darwin_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "ea7cf36107284dd33e209be9865fe143c1cc75efeb7dfd26bab21120215f0a1b"
+      sha256 "b033d1fdcf6c277baec374e8999125170d9ec8986936dab5180d4da68e93db9f"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.1.0/cage_0.1.0_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_darwin_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "3b20622cb74bba955a35a35ea5ee5046bc11d615555d7e179c6b7c5e670919c3"
+      sha256 "b9dac608a3452e1c8b13fdfc00ec55a8b3e33b05b208240fc482575477c3b3ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.1.0/cage_0.1.0_linux_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_linux_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "6a52e5908b222aaa7e94bfd087e0132bf9b2c153eee779e5fc5f302b55428ab5"
+      sha256 "3f05c25b615a1ce8c0794a86e2654018d42e72fc327141a95d7c87e6a380e498"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.1.0/cage_0.1.0_linux_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_linux_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "0368e48b3d0aa6077d6061ec724ce62bea4345cd228b2a0eeef37458f21baaa0"
+      sha256 "ca17651fe47354db72fcecbfc1ea618ad1153da7b05536ce98320a85af7c5316"
     end
   end
 
