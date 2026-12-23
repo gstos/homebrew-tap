@@ -6,34 +6,34 @@ require_relative "../lib/clutch_github_private_release_download_strategy"
 class Clutch < Formula
   desc "Daemonless Universal Agent Launcher, Composable Template Engine & Wheel Resource Layer"
   homepage "https://github.com/gstos/clutch"
-  version "0.3.2"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.3.2/clutch-0.3.2-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.4.2/clutch-0.4.2-darwin-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "6d9ef610cbd174607951f9fec351c4cd67592487aca434a8b88890672c8171e0"
+      sha256 "c377693689f8d95380141a068ed3f44a9faf9daf5a3925075beb99c6769c18f4"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.3.2/clutch-0.3.2-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.4.2/clutch-0.4.2-darwin-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "78c9d09d1132ebd2a0f2f8fc52a0ace3a1aca6a7a9c46b7153183ebd3abff0fb"
+      sha256 "5e30ac2bb631d8b78ce9f1a9a21f7cb51eb89e20d4ed126a141d43d2d0b01b2d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/clutch/releases/download/v0.3.2/clutch-0.3.2-linux-arm64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.4.2/clutch-0.4.2-linux-arm64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "9a0273cdb4d93b357b32c51d312983f2af3d300bd56c8facd5e0d36f181a8bbe"
+      sha256 "cc6ea9bd0ffe4636c81eefb2d05e972d86f41d85a65f98642d8fb4800f7c65ce"
     end
 
     on_intel do
-      url "https://github.com/gstos/clutch/releases/download/v0.3.2/clutch-0.3.2-linux-amd64.tar.gz",
+      url "https://github.com/gstos/clutch/releases/download/v0.4.2/clutch-0.4.2-linux-amd64.tar.gz",
           using: ClutchGitHubPrivateReleaseDownloadStrategy
-      sha256 "b2000f16327b7896874f46ce1c5f762187cb7f1a7a08d9841cf8eb3ca5196575"
+      sha256 "2fbd0580fb115c0787ce4334f7dbaedd509ebb9273394278d4fa2584121b6ae8"
     end
   end
 
