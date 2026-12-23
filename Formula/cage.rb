@@ -6,34 +6,34 @@ require_relative "../lib/cage_github_private_release_download_strategy"
 class Cage < Formula
   desc "Isolated tool & runner jail backed by wheel leases and approvals"
   homepage "https://github.com/gstos/cage"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_darwin_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "b033d1fdcf6c277baec374e8999125170d9ec8986936dab5180d4da68e93db9f"
+      sha256 "deca33aee60ac4096a1b6b7b77f21542043156d05cef4a41c6a13be78624af42"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_darwin_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "b9dac608a3452e1c8b13fdfc00ec55a8b3e33b05b208240fc482575477c3b3ae"
+      sha256 "f252076318eb2896fe8df96cfa43ec31f4c9e7a03a189fe439e2c11c7e74105b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_linux_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_linux_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "3f05c25b615a1ce8c0794a86e2654018d42e72fc327141a95d7c87e6a380e498"
+      sha256 "57c3c6a52552164842f428d05d90338bdc8dc6bee09856d3ada95b39c43b20c6"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.2.0/cage_0.2.0_linux_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_linux_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "ca17651fe47354db72fcecbfc1ea618ad1153da7b05536ce98320a85af7c5316"
+      sha256 "c7ca7f5f378bd09227b2235319b08defa19051ae87caea054a593fe6294d2bce"
     end
   end
 
