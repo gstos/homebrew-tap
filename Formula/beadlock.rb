@@ -6,33 +6,33 @@ require_relative "../lib/beadlock_github_private_release_download_strategy"
 class Beadlock < Formula
   desc "Unified Git-native issue tracker, CoW worktrees, and R/A/W file locks (bl)"
   homepage "https://github.com/gstos/beadlock"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.4.0/bl-0.4.0-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.4.1/bl-0.4.1-darwin-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "6b1deacfc0bda3b50f3e1bf283ef6a66c41b51f242481f2a7af41b6ebe7874ae"
+      sha256 "b068cd958283aec2d7178a8a54b2b17bb8ecd5adf9505a0586940a3bb2b8a0f4"
     end
 
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.4.0/bl-0.4.0-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.4.1/bl-0.4.1-darwin-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "99bc8b17a6ebfb16b69306773dd33e30d92d53ce52b836f0f1b6d2dd9aff5da1"
+      sha256 "0fd566b6cca3f5771eca3d7d0dbf5aa62e80173adbeb4b43333518898d04bba0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.4.0/bl-0.4.0-linux-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.4.1/bl-0.4.1-linux-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "a31989079585b4a08e47b6344874d0d032a3fe12b9fc3c4d74b8f2996ecb2ce8"
+      sha256 "88cdbb874438bf1ff14a2d864a7b1bf5f923589c78a8cb21e44b864bcc86f1fd"
     end
 
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.4.0/bl-0.4.0-linux-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.4.1/bl-0.4.1-linux-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "44c309068d0376ed8af4c8512e0166cd98f8c2d92ab7fb3dd6c146e6930fdeb3"
+      sha256 "daa55928569ac1b52034d97e2c617433aa64bc77e1a5e49c3d495fec1753b9e9"
     end
   end
 
