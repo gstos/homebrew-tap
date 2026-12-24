@@ -6,34 +6,34 @@ require_relative "../lib/cage_github_private_release_download_strategy"
 class Cage < Formula
   desc "Isolated tool & runner jail backed by wheel leases and approvals"
   homepage "https://github.com/gstos/cage"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.0/cage_0.3.0_darwin_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "deca33aee60ac4096a1b6b7b77f21542043156d05cef4a41c6a13be78624af42"
+      sha256 "8736393153f92cb7515a22028622fb36fb4fa1fbba268e5e5be2731995b7eec6"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.0/cage_0.3.0_darwin_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "f252076318eb2896fe8df96cfa43ec31f4c9e7a03a189fe439e2c11c7e74105b"
+      sha256 "9dd22f83af9ab6a63237812d109be336ba189aa79475bbf220be2ad490952a6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_linux_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.0/cage_0.3.0_linux_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "57c3c6a52552164842f428d05d90338bdc8dc6bee09856d3ada95b39c43b20c6"
+      sha256 "909a7f497a00e7292461203a122b131baa7a010cf77ad45958056876dfc8084b"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.2.1/cage_0.2.1_linux_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.0/cage_0.3.0_linux_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "c7ca7f5f378bd09227b2235319b08defa19051ae87caea054a593fe6294d2bce"
+      sha256 "733631039650126f75cc76e0bccfd359becd1769f3dd666f44cd1c3d3a03b7ac"
     end
   end
 
