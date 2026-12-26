@@ -6,34 +6,34 @@ require_relative "../lib/cage_github_private_release_download_strategy"
 class Cage < Formula
   desc "Isolated tool & runner jail backed by wheel leases and approvals"
   homepage "https://github.com/gstos/cage"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.3.2/cage_0.3.2_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.3/cage_0.3.3_darwin_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "a29de711d8850ed36558f9e46a53f92d4e287b487f0d72733f059bd2152f1cbd"
+      sha256 "2d416c972796d91449363cec8b9dedff61e2d245c6651af520d4873da8395571"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.3.2/cage_0.3.2_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.3/cage_0.3.3_darwin_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "be734d0099d115e2e7f62c71dab0e601fe342390157ec3e13ddfcea57a6f138b"
+      sha256 "53da13645b281902d54fc321a7cb00c90c7e75481b17707213b7c350f007ee26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/cage/releases/download/v0.3.2/cage_0.3.2_linux_arm64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.3/cage_0.3.3_linux_arm64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "178ef85bbb6b1d2bc4ca80ea53d0dc4b7987f1b191422499639e852a8eeb15e9"
+      sha256 "8e21bcfddc071b0e75594122a287ba5b21ac8657f9697e736d3bdf347ba6a1d4"
     end
 
     on_intel do
-      url "https://github.com/gstos/cage/releases/download/v0.3.2/cage_0.3.2_linux_amd64.tar.gz",
+      url "https://github.com/gstos/cage/releases/download/v0.3.3/cage_0.3.3_linux_amd64.tar.gz",
           using: CageGitHubPrivateReleaseDownloadStrategy
-      sha256 "f3b49c05b4e051e82f79e62d3cea06965cc7b4108cf798c6290bf69eacdf4164"
+      sha256 "bd412ce21491a70ff47f748e49b800a29efd21df300698d6be40d5f603901932"
     end
   end
 
