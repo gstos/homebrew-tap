@@ -5,30 +5,30 @@ require_relative "../lib/wheel_github_private_release_download_strategy"
 class WheelRex < Formula
   desc "Rex terminal multiplexer companion plugin for wheel"
   homepage "https://github.com/gstos/wheel"
-  version "0.5.4"
+  version "0.5.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel-rex_0.5.4_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.5/wheel-rex_0.5.5_darwin_arm64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "243a9adc9d5373e66528acf24e5cc533f73f72d349358ac7a0cff6b862706923"
+      sha256 "5110385a442dbe527b6351047e61510009752ab42735a6b7eaae254d671f946c"
     else
-      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel-rex_0.5.4_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.5/wheel-rex_0.5.5_darwin_amd64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "480e1797f83fa0606319519efcd93e765d2d4b1aa14853d7fcf7d9660d4ff789"
+      sha256 "44c7957a3714141705fac33eecfa7df5876737850685a3fa0866612c6fc454a2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel-rex_0.5.4_linux_arm64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.5/wheel-rex_0.5.5_linux_arm64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "0995654288eaf2ec4c7cd579907228221652fa7c656f63a2688d9d704455c871"
+      sha256 "b8d3eddb3f5a9ad4ae5180da7afd6784ee3c8be50067c6df4aed5a3f01d68285"
     else
-      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel-rex_0.5.4_linux_amd64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.5/wheel-rex_0.5.5_linux_amd64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "f66084f11c2b5956d7b9c33af38a86b204c2c5943c2ce387c8428fa41f953de8"
+      sha256 "fa02e9974bfb53ce91f1bf034103cbed2e912e3999f3538427d39973447911a3"
     end
   end
 
