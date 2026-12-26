@@ -5,30 +5,30 @@ require_relative "../lib/wheel_github_private_release_download_strategy"
 class Wheel < Formula
   desc "Fractal control plane and protocol-agnostic mediator for A2A, MCP, and hierarchical resources"
   homepage "https://github.com/gstos/wheel"
-  version "0.5.3"
+  version "0.5.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gstos/wheel/releases/download/v0.5.3/wheel_0.5.3_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel_0.5.4_darwin_arm64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "d820679f143cc3f891c7af69ea2fc0ebca46303ee52e8cd49999a8bc881425f7"
+      sha256 "b760d1949be13e80392259d6e32b6fb0c3ee96c9fc77cd0ed4e01aa6ce6730a2"
     else
-      url "https://github.com/gstos/wheel/releases/download/v0.5.3/wheel_0.5.3_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel_0.5.4_darwin_amd64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "31ca81f71857a6ef0c376775369d0fb5a825b99df29af74fe93efea84d94d78a"
+      sha256 "3c542a9cd540ea89885dc72b70458cd2c588ece124d31122fb7edb2932f7860c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gstos/wheel/releases/download/v0.5.3/wheel_0.5.3_linux_arm64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel_0.5.4_linux_arm64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "097b395b0467b535acfac312a267a01e74be9a8872aa9a2acbca6b351abe0b4f"
+      sha256 "218c0e689a4a067382f2057e282c9515be1ac1abb5fe9c6c10969cd132bdabf1"
     else
-      url "https://github.com/gstos/wheel/releases/download/v0.5.3/wheel_0.5.3_linux_amd64.tar.gz",
+      url "https://github.com/gstos/wheel/releases/download/v0.5.4/wheel_0.5.4_linux_amd64.tar.gz",
           using: WheelGitHubPrivateReleaseDownloadStrategy
-      sha256 "3776df69566ad9e925055e6acfd69239bd9af61523f1c036c7ff2224c938ae87"
+      sha256 "567f2d89d9257a8082c35365770e1c2fd04fd2aed14c470acd6831e405022e6f"
     end
   end
 
