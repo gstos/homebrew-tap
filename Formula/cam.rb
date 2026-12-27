@@ -6,34 +6,34 @@ require_relative "../lib/cam_github_private_release_download_strategy"
 class Cam < Formula
   desc "Shared, harness-agnostic project memory (decisions, gotchas, logbook) in a hidden Git ref with SQLite FTS5"
   homepage "https://github.com/gstos/cam"
-  version "0.2.5"
+  version "0.2.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/cam/releases/download/v0.2.5/cam_0.2.5_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/cam/releases/download/v0.2.6/cam_0.2.6_darwin_arm64.tar.gz",
           using: CamGitHubPrivateReleaseDownloadStrategy
-      sha256 "6d95ab2ebd8b3abd3d83cc75cb1a2fc37a1ea31b021066c3d32e6076ee65f170"
+      sha256 "89a429d3113940efba53568e2e82eb1c64fffce28431a0abcb24b1a850336f67"
     end
 
     on_intel do
-      url "https://github.com/gstos/cam/releases/download/v0.2.5/cam_0.2.5_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/cam/releases/download/v0.2.6/cam_0.2.6_darwin_amd64.tar.gz",
           using: CamGitHubPrivateReleaseDownloadStrategy
-      sha256 "73ce93b5497f75ef5902605f5adb40e8859641c7233b9500b330a9a5e38ded9f"
+      sha256 "e548571433e176c2e6dbc55ce0a0c384ef071f504fbab9c43df7d1764bb127fd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/cam/releases/download/v0.2.5/cam_0.2.5_linux_arm64.tar.gz",
+      url "https://github.com/gstos/cam/releases/download/v0.2.6/cam_0.2.6_linux_arm64.tar.gz",
           using: CamGitHubPrivateReleaseDownloadStrategy
-      sha256 "325ea09eac34395d99cc4fbcf4caafef12afa187b62e35865d6a5b65f202b95f"
+      sha256 "cb19be83729d4527d483086c2969b0f8dc1a1a7eae573a77f22afa00cecd2b52"
     end
 
     on_intel do
-      url "https://github.com/gstos/cam/releases/download/v0.2.5/cam_0.2.5_linux_amd64.tar.gz",
+      url "https://github.com/gstos/cam/releases/download/v0.2.6/cam_0.2.6_linux_amd64.tar.gz",
           using: CamGitHubPrivateReleaseDownloadStrategy
-      sha256 "2ea945a00a589deb5d736b0e8b6a95cc7276133df386c8ed92ad4deb1a482b31"
+      sha256 "abdc438e281c7840df6389191729409aad75351ba59acf17832cd54ca67c944c"
     end
   end
 
