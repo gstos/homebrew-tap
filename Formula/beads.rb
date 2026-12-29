@@ -6,33 +6,33 @@ require_relative "../lib/beadlock_github_private_release_download_strategy"
 class Beads < Formula
   desc "Slim Git-native issue tracker and dependency DAG (bd)"
   homepage "https://github.com/gstos/beadlock"
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.5.4/beads-0.5.4-darwin-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.5.5/beads-0.5.5-darwin-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "3353a4be55d768100221f26f87e3bde2c991c2583fcf3a90cc83fbf77659f1a7"
+      sha256 "f846f6f39e649f5d0f516aa6ef4527c56944613fe7ed943d5ce64a402c462690"
     end
 
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.5.4/beads-0.5.4-darwin-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.5.5/beads-0.5.5-darwin-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "0f6999f058177f0b57cdbff1f93b52d9662bc373e74c74d6edd3e6fdaa6d30c0"
+      sha256 "60e86518d44993cdd4eca417f262ac30527749b2e2eb416450f5d44e711f67d9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gstos/beadlock/releases/download/v0.5.4/beads-0.5.4-linux-amd64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.5.5/beads-0.5.5-linux-amd64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "f424e1cb56cc8dc0321b549a97749d1405d8bba77944eb36bea2e9019496dcf8"
+      sha256 "5a8359665bf60b2a1cf3e0190ca441b8231bf4deb1114a0786ee7e3c6bf098a3"
     end
 
     on_arm do
-      url "https://github.com/gstos/beadlock/releases/download/v0.5.4/beads-0.5.4-linux-arm64.tar.gz",
+      url "https://github.com/gstos/beadlock/releases/download/v0.5.5/beads-0.5.5-linux-arm64.tar.gz",
           using: BeadlockGitHubPrivateReleaseDownloadStrategy
-      sha256 "109fccf1b5849bdc145e8c2a2ccc276b37447dacb6eee4e684b145943bfaed95"
+      sha256 "b3992825048c017a4799fe4315c7ca873fc3c387f9b01c3d931024db584fb00b"
     end
   end
 
