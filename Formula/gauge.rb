@@ -6,34 +6,34 @@ require_relative "../lib/gauge_github_private_release_download_strategy"
 class Gauge < Formula
   desc "Fleet monitoring and control WebUI dashboard for the wheel ecosystem"
   homepage "https://github.com/gstos/gauge"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gstos/gauge/releases/download/v0.1.0/gauge_0.1.0_darwin_arm64.tar.gz",
+      url "https://github.com/gstos/gauge/releases/download/v0.2.0/gauge_0.2.0_darwin_arm64.tar.gz",
           using: GaugeGitHubPrivateReleaseDownloadStrategy
-      sha256 "6645bedf86efaa84bddcf2c80c081ed388134f6e1bc01bb5e1f705cae6a15fb3"
+      sha256 "9f6c566ec9720a1c56ee1d28e71690400100e4c4ef8b2c294be7fe462232c829"
     end
 
     on_intel do
-      url "https://github.com/gstos/gauge/releases/download/v0.1.0/gauge_0.1.0_darwin_amd64.tar.gz",
+      url "https://github.com/gstos/gauge/releases/download/v0.2.0/gauge_0.2.0_darwin_amd64.tar.gz",
           using: GaugeGitHubPrivateReleaseDownloadStrategy
-      sha256 "7de8263f06879feea9f7961c2474574c60c27505bba1c051df12f7cd3369859a"
+      sha256 "cb50f5e59dbe291a5f2f43a5b197f75ad9765c17af8305f21b4c9892f9d0d19e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gstos/gauge/releases/download/v0.1.0/gauge_0.1.0_linux_arm64.tar.gz",
+      url "https://github.com/gstos/gauge/releases/download/v0.2.0/gauge_0.2.0_linux_arm64.tar.gz",
           using: GaugeGitHubPrivateReleaseDownloadStrategy
-      sha256 "4420321f0a9bef68fdd6b904d8cb6e06998693be38f5696f42b487e270472c25"
+      sha256 "a06998925f08493872cdda49d352497d3280657a5217bed0c2708aaf25cb1879"
     end
 
     on_intel do
-      url "https://github.com/gstos/gauge/releases/download/v0.1.0/gauge_0.1.0_linux_amd64.tar.gz",
+      url "https://github.com/gstos/gauge/releases/download/v0.2.0/gauge_0.2.0_linux_amd64.tar.gz",
           using: GaugeGitHubPrivateReleaseDownloadStrategy
-      sha256 "20215561efff6d7eb9cd91d6a8d4ea94eb7c8dd5b6fead359eb8daae2b94f4be"
+      sha256 "e1127d3ad60e12ccea69b40175559d9e1989c2ee4e618f72ab2cf64baed0104e"
     end
   end
 
